@@ -1,0 +1,95 @@
+import { GalleryItem, ReelHighlight } from '../types';
+
+export const galleryItems: GalleryItem[] = [
+  {
+    id: 'gal-1',
+    title: 'Signature Blush Satin Presentation',
+    category: 'Hampers',
+    image: '/images/hero-gift-box-1.jpg',
+    aspect: 'landscape',
+    caption: 'Our signature blush pink box finished with a sculpted champagne-gold satin bow.',
+  },
+  {
+    id: 'gal-2',
+    title: 'Studio Wax Seal Craftsmanship',
+    category: 'Personalized',
+    image: '/images/brand-story.jpg',
+    aspect: 'portrait',
+    caption: 'Every bespoke note is hand-sealed with warm champagne wax and dried florals.',
+  },
+  {
+    id: 'gal-3',
+    title: 'Blush Garden Rose & Ivory Wrap',
+    category: 'Florals',
+    image: '/images/flower-bouquet.jpg',
+    aspect: 'square',
+    caption: 'Pastel garden roses cradled in textured ivory paper and silky ribbon.',
+  },
+  {
+    id: 'gal-4',
+    title: 'Velvet Keepsake Reveal',
+    category: 'Celebrations',
+    image: '/images/hero-gift-box-2.jpg',
+    aspect: 'landscape',
+    caption: 'Soft rose velvet and layered golden ribbons crafted for romantic milestones.',
+  },
+  {
+    id: 'gal-5',
+    title: 'Gold-Leaf Truffle Atelier',
+    category: 'Celebrations',
+    image: '/images/chocolate-gift.jpg',
+    aspect: 'square',
+    caption: 'Artisanal chocolate truffles dusted in edible gold inside our blush tray.',
+  },
+  {
+    id: 'gal-6',
+    title: 'The Grand Tiered Reveal',
+    category: 'Hampers',
+    image: '/images/hero-gift-box-3.jpg',
+    aspect: 'landscape',
+    caption: 'Layered blush and ivory boxes surrounded by scattered rose petals.',
+  },
+  {
+    id: 'gal-7',
+    title: 'Artisanal Ribbon & Keepsake Details',
+    category: 'Decor',
+    image: '/images/brand-story.jpg',
+    aspect: 'portrait',
+    caption: 'Warm morning light across linen textures, brass accents, and dried blooms.',
+  },
+  {
+    id: 'gal-8',
+    title: 'Pastel Rose Bouquet Pairing',
+    category: 'Florals',
+    image: '/images/flower-bouquet.jpg',
+    aspect: 'square',
+    caption: 'Hand-tied garden stems designed to complement any signature gift box.',
+  },
+];
+
+export const reelHighlights: ReelHighlight[] = [
+  {
+    id: 'reel-1',
+    title: 'Behind the Ribbon: Wrapping a Signature Box',
+    duration: '0:24',
+    tag: 'Studio Craft',
+    coverImage: '/images/brand-story.jpg',
+    description: 'See how our champagne-gold satin bows and wax seals come together by hand.',
+  },
+  {
+    id: 'reel-2',
+    title: 'Unboxing the Blush Luxury Keep-Box',
+    duration: '0:30',
+    tag: 'Reveal Moment',
+    coverImage: '/images/hero-gift-box-1.jpg',
+    description: 'A closer look inside our signature keepsake presentation curated for milestone celebrations.',
+  },
+  {
+    id: 'reel-3',
+    title: 'Curating Blush Blooms & Gold Truffles',
+    duration: '0:19',
+    tag: 'Pairing Story',
+    coverImage: '/images/flower-bouquet.jpg',
+    description: 'Soft garden roses paired with artisan confections for unforgettable surprises.',
+  },
+];

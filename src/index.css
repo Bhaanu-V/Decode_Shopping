@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+@theme {
+  --color-blush: #F4C7D3;
+  --color-soft-rose: #E8AEBB;
+  --color-champagne: #D6B46A;
+  --color-champagne-light: #EAD39C;
+  --color-rose-gold: #C98D83;
+  --color-ivory: #FFF8F0;
+  --color-cream: #F8EFE5;
+  --color-burgundy: #682F43;
+  --color-burgundy-dark: #4B1F2F;
+  --color-soft-brown: #795B52;
+
+  --font-display: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --font-editorial: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #FFF8F0;
+    color: #682F43;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #FFF8F0;
+    color: #682F43;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-editorial {
+    font-family: var(--font-editorial);
+  }
+}
+
+/* Custom luxury scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F8EFE5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #D6B46A, #C98D83);
+  border-radius: 9999px;
+}
+
+/* Ken Burns cinematic motion */
+@keyframes kenBurnsZoomPan {
+  0% {
+    transform: scale(1) translate3d(0%, 0%, 0);
+  }
+  50% {
+    transform: scale(1.075) translate3d(-1.5%, -0.8%, 0);
+  }
+  100% {
+    transform: scale(1.03) translate3d(1.2%, 0.5%, 0);
+  }
+}
+
+@keyframes shimmerSweep {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(220%) skewX(-18deg);
+  }
+}
+
+.animate-ken-burns {
+  animation: kenBurnsZoomPan 22s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.shimmer-sweep {
+  position: relative;
+  overflow: hidden;
+}
+
+.shimmer-sweep::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 248, 240, 0.35),
+    rgba(214, 180, 106, 0.25),
+    transparent
+  );
+  transform: translateX(-120%) skewX(-18deg);
+  transition: none;
+  pointer-events: none;
+}
+
+.shimmer-sweep:hover::after {
+  animation: shimmerSweep 1.1s ease-out forwards;
+}
+
+/* Frosted glass luxury surfaces */
+.glass-ivory {
+  background: rgba(255, 248, 240, 0.86);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.glass-burgundy {
+  background: rgba(104, 47, 67, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-ken-burns {
+    animation: none !important;
+  }
+  .shimmer-sweep:hover::after {
+    animation: none !important;
+  }
+}
